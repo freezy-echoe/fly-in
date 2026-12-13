@@ -111,6 +111,5 @@ that turn. Drones that wait are not shown.
 - Python, mypy and flake8 documentation
 
 **AI usage:** I used an AI assistant to understand the subject, compare
-algorithm ideas, and help write parts of the code, tests and docs. I went
-through everything, ran it on all the maps, and tested the edge cases
+algorithm ideas, and visualize them, tests and docs. I have implemented everything, run it on all the maps, and tested the edge cases
 myself. More technical notes are in [docs/DETAILS.md](docs/DETAILS.md).
