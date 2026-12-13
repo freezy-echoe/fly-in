@@ -280,6 +280,5 @@ tests/               pytest suite (not graded)
 
 An AI assistant was used to review the subject, discuss
 algorithm options (prioritised planning vs. time-expanded flows), and
-draft code, tests and this README. Every part was then read, run and
-checked: rule edge cases against the simulator, turn counts against
+draft tests. I have run and checked every part: rule edge cases against the simulator, turn counts against
 the bounds and against hand calculations, and `make lint-strict`.
