@@ -1,0 +1,19 @@
+# Stress test: 300 drones through three lanes of different speeds
+nb_drones: 300
+start_hub: depot 0 0 [color=green]
+hub: fast1 1 1 [zone=priority color=cyan]
+hub: fast2 2 1 [zone=priority color=cyan]
+hub: wide1 1 0 [color=blue max_drones=3]
+hub: wide2 2 0 [color=blue max_drones=3]
+hub: slow1 1 -1 [zone=restricted color=red max_drones=4]
+hub: slow2 2 -1 [zone=restricted color=red max_drones=4]
+end_hub: city 3 0 [color=yellow]
+connection: depot-fast1
+connection: fast1-fast2
+connection: fast2-city
+connection: depot-wide1 [max_link_capacity=3]
+connection: wide1-wide2 [max_link_capacity=3]
+connection: wide2-city [max_link_capacity=3]
+connection: depot-slow1 [max_link_capacity=4]
+connection: slow1-slow2 [max_link_capacity=4]
+connection: slow2-city [max_link_capacity=4]

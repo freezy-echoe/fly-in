@@ -1,0 +1,17 @@
+# A detour forces drones to cross a corridor; inline comments are allowed
+nb_drones: 6
+start_hub: s 0 0 [color=green]
+hub: a 1 1 [color=blue]   # upper lane
+hub: b 1 -1 [color=blue]  # lower lane
+hub: c 2 0 [color=orange max_drones=2]
+hub: d 3 0 [zone=priority color=cyan]
+hub: wall 2 2 [zone=blocked]
+end_hub: t 4 0 [color=red]
+connection: s-a
+connection: s-b
+connection: a-c
+connection: b-c
+connection: a-wall
+connection: c-d [max_link_capacity=2]
+connection: c-t
+connection: d-t

@@ -1,0 +1,7 @@
+# The end zone itself is restricted: every arrival is a 2-turn flight
+nb_drones: 4
+start_hub: base 0 0 [color=green max_drones=999]
+hub: relay 1 0 [color=cyan max_drones=2]
+end_hub: vault 2 0 [zone=restricted color=gold]
+connection: base-relay [max_link_capacity=2]
+connection: relay-vault [max_link_capacity=2]
